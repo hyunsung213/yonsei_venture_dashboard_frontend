@@ -7,7 +7,6 @@
 
 - **기간:** 2026.04.07 – 2026.09.10
 - **형태:** 개인 프로젝트 · 대외활동
-- **내 역할:** 설계·프론트엔드·백엔드·배포 설정 전담, 커밋 25/25
 - **진행 상태:** 동작하는 프로토타입
 - **저장소:** [yosei_venture_frontend](https://github.com/hyunsung213/yosei_venture_frontend) (프론트엔드) · [yonsei_venture_backend](https://github.com/hyunsung213/yonsei_venture_backend) (백엔드) · [yonsei_venture_dashboard_frontend](https://github.com/hyunsung213/yonsei_venture_dashboard_frontend) (프론트엔드) · [yonsei_venture_dashboard_backend](https://github.com/hyunsung213/yonsei_venture_dashboard_backend) (백엔드)
 - **이 저장소:** 프론트엔드
